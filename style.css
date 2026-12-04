@@ -1,44 +1,98 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  }
+
 body {
-    background-color: #f4f6f9;
-    font-family: Arial, sans-serif;
-    margin: 0;
-    text-align: center;
+background-color: #f5f7fb;
+font-family: Arial, sans-serif;
+color: #263445;
+line-height: 1.6;
 }
 
+/* Navigation */
+
 nav {
-    background-color: #243b55;
-    padding: 20px;
+background-color: #ffffff;
+padding: 20px;
+text-align: center;
+box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
 }
 
 nav a {
-    color: white;
-    text-decoration: none;
-    margin: 12px;
-    font-size: 16px;
+color: #243b55;
+text-decoration: none;
+margin: 0 15px;
+font-size: 15px;
+font-weight: bold;
+transition: 0.3s;
 }
 
 nav a:hover {
-    color: #91c8e4;
+color: #3182ce;
 }
+
+/* Sections */
 
 section {
-    padding: 60px 20px;
+max-width: 1000px;
+margin: 50px auto;
+padding: 40px;
+background-color: #ffffff;
+border-radius: 12px;
+box-shadow: 0 4px 18px rgba(0, 0, 0, 0.04);
 }
 
+/* Headings */
+
 h1 {
-    color: #243b55;
-    font-size: 40px;
+color: #243b55;
+font-size: 36px;
+margin-bottom: 15px;
 }
 
 h2 {
-    color: #456990;
+color: #456990;
+margin-bottom: 12px;
 }
 
+/* Paragraphs */
+
 p {
-    color: #555;
-    font-size: 18px;
+color: #5b6573;
+font-size: 16px;
+margin-bottom: 12px;
+}
+
+/* Homepage */
+
+.home {
+padding: 100px 30px;
+text-align: center;
+margin-top: 70px;
+}
+
+/* Mobile layout */
+
+@media (max-width: 600px) {
+nav a {
+display: inline-block;
+margin: 7px;
+font-size: 14px;
+}
+
+section {
+    margin: 20px;
+    padding: 25px;
+}
+
+h1 {
+    font-size: 28px;
 }
 
 .home {
-    padding-top: 120px;
+    padding: 70px 20px;
 }
+
+    }
